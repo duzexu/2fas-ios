@@ -23,8 +23,6 @@ public enum Config {
     public static let tosURL = URL(string: "https://2fas.com/terms-of-service/")!
     public static let allowedTimeIntervalDifference: Int = 5
         
-    public static let suiteName = "group.twofas.com"
-    
     public enum API {
         public static let baseURL = URL(string: "https://api2.2fas.com")!
     }

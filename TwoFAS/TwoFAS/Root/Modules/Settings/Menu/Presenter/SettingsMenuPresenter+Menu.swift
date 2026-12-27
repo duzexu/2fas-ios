@@ -76,26 +76,6 @@ extension SettingsMenuPresenter {
             ]
         )
         
-        let areWidgetsOn = interactor.areWidgetsEnabled
-        var advancedCells: [SettingsMenuCell] = []
-        advancedCells.append(.init(
-            icon: Asset.settingsBrowserExtension.image,
-            title: T.Browser.browserExtension,
-            accessory: .arrow,
-            action: .navigation(navigatesTo: .browserExtension)
-        ))
-        advancedCells.append(.init(
-            icon: Asset.settingsWidget.image,
-            title: T.Settings.widgets,
-            accessory: .toggle(kind: .widgets, isOn: areWidgetsOn)
-        ))
-        
-        let advancedWidgets = SettingsMenuSection(
-            title: T.Settings.advanced,
-            cells: advancedCells,
-            footer: T.Settings.displaySelectedServices
-        )
-        
         let appearance = SettingsMenuSection(
             title: nil,
             cells: [
@@ -168,7 +148,6 @@ extension SettingsMenuPresenter {
             backup,
             security,
             donate,
-            advancedWidgets,
             externalImport,
             appearance,
             trash,

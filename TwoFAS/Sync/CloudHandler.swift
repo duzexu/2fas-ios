@@ -74,6 +74,32 @@ public protocol CloudHandlerType: AnyObject {
     func resetBeforeMigration()
 }
 
+final class LocalCloudHandler: CloudHandlerType {
+    let currentState: CloudCurrentState = .disabledNotAvailable(reason: .other)
+    let isConnected = false
+    var userToggledState: UserToggledState?
+    var secretSyncError: SecretSyncError?
+
+    func registerForStateChange(_ listener: @escaping CloudHandlerStateListener, with id: String) {}
+    func unregisterForStateChange(id: String) {}
+
+    func didReceiveRemoteNotification(
+        userInfo: [AnyHashable: Any],
+        fetchCompletionHandler completionHandler: @escaping (UIBackgroundFetchResult) -> Void
+    ) {
+        completionHandler(.noData)
+    }
+
+    func checkState() {}
+    func synchronize() {}
+    func enable() {}
+    func disable(notify: Bool) {}
+    func clearBackup() {}
+    func setTimeOffset(_ offset: Int) {}
+    func resetStateBeforeSync() {}
+    func resetBeforeMigration() {}
+}
+
 final class CloudHandler: CloudHandlerType {
     var stateChange: StateChange?
     var secretSyncError: SecretSyncError?

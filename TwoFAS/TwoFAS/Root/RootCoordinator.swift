@@ -47,9 +47,7 @@ final class RootCoordinator: Coordinator {
     private let categoryHandler: CategoryHandler
     private let sectionHandler: SectionHandler
     
-    private var pushNotificationRegistrationInteractor: PushNotificationRegistrationInteracting?
     private var fileInteractor: FileInteracting?
-    private var registerDeviceInteractor: RegisterDeviceInteracting?
     private var linkInteractor: LinkInteracting?
     private var cameraPermissionInteractor: CameraPermissionInteracting?
         
@@ -133,17 +131,11 @@ final class RootCoordinator: Coordinator {
         
         fileInteractor = InteractorFactory.shared.fileInteractor()
         
-        let pushInteractor = InteractorFactory.shared.pushNotificationRegistrationInteractor()
-        pushNotificationRegistrationInteractor = pushInteractor
-
         let camera = CameraPermissionInteractor(mainRepository: MainRepositoryImpl.shared)
         cameraPermissionInteractor = camera
         
-        initialStateDataController.set(children: [pushInteractor, camera])
+        initialStateDataController.set(children: [camera])
         initialStateDataController.initialize()
-        
-        registerDeviceInteractor = InteractorFactory.shared.registerDeviceInteractor()
-        registerDeviceInteractor?.initialize()
         
         linkInteractor = InteractorFactory.shared.linkInteractor()
     }

@@ -21,22 +21,6 @@ import Foundation
 
 extension BackupMenuPresenter {
     func buildMenu() -> [BackupMenuSection] {
-        let cloudBackup = BackupMenuSection(
-            title: T.Backup.cloudBackup,
-            cells: [
-                .init(
-                    icon: nil,
-                    title: T.Backup.icloudSync,
-                    accessory: .init(
-                        kind: .backup,
-                        isOn: interactor.isBackupOn,
-                        isActive: interactor.isBackupAvailable
-                    )
-                )
-            ],
-            footer: T.Backup.sectionDescription
-        )
-        
         let exportEnabled = interactor.exportEnabled
         let fileBackup = BackupMenuSection(
             title: T.Backup.fileBackup,
@@ -54,26 +38,6 @@ extension BackupMenuPresenter {
             footer: T.Backup.fileBackupOfflineTitle
         )
         
-        let cloudBackupDeletition = BackupMenuSection(
-            title: T.Backup.backupRemoval,
-            cells: [
-                .init(
-                    title: T.Backup.delete2fasBackup,
-                    action: .deleteCloudBackup
-                )
-            ],
-            footer: T.Backup.warningIntroduction
-        )
-        
-        var menu: [BackupMenuSection] = [
-            cloudBackup,
-            fileBackup
-        ]
-        
-        if interactor.isCloudBackupConnected {
-            menu.append(cloudBackupDeletition)
-        }
-
-        return menu
+        return [fileBackup]
     }
 }

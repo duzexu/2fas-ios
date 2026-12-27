@@ -50,7 +50,7 @@ final class UserDefaultsRepositoryImpl: UserDefaultsRepository {
         case tokensHidden
     }
     private let userDefaults = UserDefaults()
-    private let sharedDefaults = UserDefaults(suiteName: Config.suiteName)!
+    private let sharedDefaults = UserDefaults.standard
     
     private let encoder = JSONEncoder()
     private let decoder = JSONDecoder()

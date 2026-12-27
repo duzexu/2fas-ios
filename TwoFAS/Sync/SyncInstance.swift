@@ -33,41 +33,7 @@ public enum SyncInstance {
         coreDataStack.logError = { errorLog($0) }
         
         let logHandler = LogHandler(coreDataStack: coreDataStack)
-        let sectionHandler = SectionHandler(coreDataStack: coreDataStack)
-        let serviceHandler = ServiceHandler(coreDataStack: coreDataStack)
-        let infoHandler = InfoHandler()
-        let commonItemHandler = CommonItemHandler(
-            commonSectionHandler: commonSectionHandler,
-            commonServiceHandler: commonServiceHandler,
-            logHandler: logHandler
-        )
-        let cloudKit = CloudKit()
-        
-        let itemHandler = ItemHandler(
-            sectionHandler: sectionHandler,
-            serviceHandler: serviceHandler,
-            infoHandler: infoHandler,
-            logHandler: logHandler
-        )
-        let itemHandlerMigrationProxy = ItemHandlerMigrationProxy(
-            itemHandler: itemHandler,
-            commonServiceHandler: commonServiceHandler,
-            logHandler: logHandler
-        )
-        let syncHandler = SyncHandler(
-            itemHandler: itemHandlerMigrationProxy,
-            commonItemHandler: commonItemHandler,
-            logHandler: logHandler,
-            cloudKit: cloudKit
-        )
-        let cloudAvailability = CloudAvailability(container: syncHandler.container)
-        cloudHandler = CloudHandler(
-            cloudAvailability: cloudAvailability,
-            syncHandler: syncHandler,
-            itemHandler: itemHandler,
-            itemHandlerMigrationProxy: itemHandlerMigrationProxy,
-            cloudKit: cloudKit
-        )
+        cloudHandler = LocalCloudHandler()
         logDataChangeImpl = LogDataChangeImpl(logHandler: logHandler)
     }
     public static func getCloudHandler() -> CloudHandlerType { cloudHandler }

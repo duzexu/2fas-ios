@@ -17,36 +17,10 @@
 //  along with this program. If not, see <https://www.gnu.org/licenses/>
 //
 
-import Foundation
-import Firebase
-import FirebaseCrashlytics
-import FirebaseMessaging
-
-final class FCM: NSObject, MessagingDelegate, FCMHandlerProtocol {
-    var didInitialize: (() -> Void)?
-    
+final class FCM: FCMHandlerProtocol {
     var FCMTokenObtained: FCMTokenObtainedCompletion?
-    
-    func initialize(enableCrashlytics: Bool) {
-        FirebaseApp.configure()
-        #if !DEBUG
-            Crashlytics.crashlytics().setCrashlyticsCollectionEnabled(enableCrashlytics)
-        #endif
-        Messaging.messaging().delegate = self
-        
-        didInitialize?()
-    }
-    
-    // MARK: - FCM Delegate
-    
-    func messaging(_ messaging: Messaging, didReceiveRegistrationToken GCMToken: String?) {
-        guard let GCMToken else { return }
-        FCMTokenObtained?(GCMToken)
-    }
-    
-    static func logDebugInfo(_ message: String) {
-        #if !DEBUG
-            Crashlytics.crashlytics().log(message)
-        #endif
-    }
+
+    func initialize(enableCrashlytics: Bool) {}
+
+    static func logDebugInfo(_ message: String) {}
 }

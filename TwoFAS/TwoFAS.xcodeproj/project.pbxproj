@@ -207,7 +207,6 @@
 		C233BD292801E5A200A9CFF2 /* PushNotificationRegistrationInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C233BD282801E5A200A9CFF2 /* PushNotificationRegistrationInteractor.swift */; };
 		C2340CB227BC4C6500746676 /* ComposeServiceViewController+TableCellHandling.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2340CB127BC4C6500746676 /* ComposeServiceViewController+TableCellHandling.swift */; };
 		C23443DE26B08EAA00C9F645 /* ExtensionsStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C23443DD26B08EAA00C9F645 /* ExtensionsStorage.swift */; };
-		C2355B4B2221D33300BA001D /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = C2355B4A2221D33300BA001D /* GoogleService-Info.plist */; };
 		C235A011298FD97D008F4FD0 /* MainSplitViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C235A010298FD97D008F4FD0 /* MainSplitViewController.swift */; };
 		C235A013298FE785008F4FD0 /* MainMenuPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C235A012298FE785008F4FD0 /* MainMenuPresenter.swift */; };
 		C235FA76229DAED80098F8E9 /* GridViewItemProviderWriting.swift in Sources */ = {isa = PBXBuildFile; fileRef = C235FA75229DAED80098F8E9 /* GridViewItemProviderWriting.swift */; };
@@ -519,7 +518,6 @@
 		C28633CD1FFABD2200C8F4B4 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C28633CC1FFABD2200C8F4B4 /* UserNotifications.framework */; };
 		C28633CF1FFABD2200C8F4B4 /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C28633CE1FFABD2200C8F4B4 /* UserNotificationsUI.framework */; };
 		C28633D21FFABD2200C8F4B4 /* NotificationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C28633D11FFABD2200C8F4B4 /* NotificationViewController.swift */; };
-		C28633D91FFABD2200C8F4B4 /* TwoFASAuth.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C28633CB1FFABD2200C8F4B4 /* TwoFASAuth.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C28633E11FFAC6B600C8F4B4 /* Storage.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C200E49A1FB3911B00D7C748 /* Storage.framework */; };
 		C28665A0261A6D93003F1835 /* CoreDataMigrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C286659F261A6D93003F1835 /* CoreDataMigrator.swift */; };
 		C28665AF261A6E0A003F1835 /* CoreDataMigrationStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = C28665AE261A6E0A003F1835 /* CoreDataMigrationStep.swift */; };
@@ -711,9 +709,6 @@
 		C2B6D78E260BB024005B599E /* ColorPickerButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2B6D78D260BB024005B599E /* ColorPickerButton.swift */; };
 		C2B6D7AA260BCB57005B599E /* TintColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2B6D7A9260BCB57005B599E /* TintColor.swift */; };
 		C2B6D7B9260BCBC7005B599E /* TintColor.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C2B6D7B8260BCBC7005B599E /* TintColor.xcassets */; };
-		C2B811D5284D1CFE009FD99D /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = C2B811D4284D1CFE009FD99D /* FirebaseCrashlytics */; };
-		C2B811D9284D1D2C009FD99D /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = C2B811D8284D1D2C009FD99D /* FirebaseRemoteConfig */; };
-		C2B811DB284D1D62009FD99D /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = C2B811DA284D1D62009FD99D /* FirebaseMessaging */; };
 		C2B90EEE281EB3CF004B8AEC /* MainRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2B90EED281EB3CF004B8AEC /* MainRepositoryImpl.swift */; };
 		C2B90EF0281EB3F8004B8AEC /* MainRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2B90EEF281EB3F8004B8AEC /* MainRepository.swift */; };
 		C2B90EF1281EC622004B8AEC /* NetworkStack.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C241D445278B9E0E00D7C604 /* NetworkStack.framework */; platformFilter = ios; };
@@ -768,10 +763,8 @@
 		C2C3AE11269E224A00506ACF /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C2C3AE10269E224A00506ACF /* SwiftUI.framework */; };
 		C2C3AE14269E224A00506ACF /* TwoFASWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C3AE13269E224A00506ACF /* TwoFASWidget.swift */; };
 		C2C3AE17269E224B00506ACF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C2C3AE16269E224B00506ACF /* Assets.xcassets */; };
-		C2C3AE1D269E224B00506ACF /* TwoFASWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C2C3AE0D269E224A00506ACF /* TwoFASWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C2C3AE27269E274700506ACF /* Intents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C2C3AE26269E274700506ACF /* Intents.framework */; };
 		C2C3AE2A269E274700506ACF /* IntentHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C3AE29269E274700506ACF /* IntentHandler.swift */; };
-		C2C3AE3F269E274700506ACF /* TwoFASServiceIntent.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C2C3AE25269E274700506ACF /* TwoFASServiceIntent.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C2C4F64728FDEF8400285B81 /* ItemHandling.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C4F64628FDEF8400285B81 /* ItemHandling.swift */; };
 		C2C4F64928FE002F00285B81 /* RecordIDGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C4F64828FE002F00285B81 /* RecordIDGenerator.swift */; };
 		C2C4F64B28FE08EB00285B81 /* InfoHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2C4F64A28FE08EB00285B81 /* InfoHandler.swift */; };
@@ -1078,13 +1071,6 @@
 			remoteGlobalIDString = C26D146A2263C5B400599101;
 			remoteInfo = Token;
 		};
-		C28633D71FFABD2200C8F4B4 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = C236666B1FB2644900989ACA /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = C28633CA1FFABD2200C8F4B4;
-			remoteInfo = TwoFASAuth;
-		};
 		C2932EF71FFE94A900FBD4D0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = C236666B1FB2644900989ACA /* Project object */;
@@ -1133,20 +1119,6 @@
 			proxyType = 1;
 			remoteGlobalIDString = C26D146A2263C5B400599101;
 			remoteInfo = Token;
-		};
-		C2C3AE1B269E224B00506ACF /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = C236666B1FB2644900989ACA /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = C2C3AE0C269E224A00506ACF;
-			remoteInfo = TwoFASWidgetExtension;
-		};
-		C2C3AE3D269E274700506ACF /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = C236666B1FB2644900989ACA /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = C2C3AE24269E274700506ACF;
-			remoteInfo = TwoFASServiceIntent;
 		};
 		C2CCEAC425CCAC150020AAE3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -1231,19 +1203,6 @@
 				C241D44C278B9E0E00D7C604 /* NetworkStack.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		C28633DD1FFABD2200C8F4B4 /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-				C2C3AE3F269E274700506ACF /* TwoFASServiceIntent.appex in Embed Foundation Extensions */,
-				C2C3AE1D269E224B00506ACF /* TwoFASWidgetExtension.appex in Embed Foundation Extensions */,
-				C28633D91FFABD2200C8F4B4 /* TwoFASAuth.appex in Embed Foundation Extensions */,
-			);
-			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		C2D756A525D9DEC1002F38E3 /* Embed Frameworks */ = {
@@ -1463,7 +1422,6 @@
 		C233BD282801E5A200A9CFF2 /* PushNotificationRegistrationInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotificationRegistrationInteractor.swift; sourceTree = "<group>"; };
 		C2340CB127BC4C6500746676 /* ComposeServiceViewController+TableCellHandling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ComposeServiceViewController+TableCellHandling.swift"; sourceTree = "<group>"; };
 		C23443DD26B08EAA00C9F645 /* ExtensionsStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionsStorage.swift; sourceTree = "<group>"; };
-		C2355B4A2221D33300BA001D /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		C235A010298FD97D008F4FD0 /* MainSplitViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainSplitViewController.swift; sourceTree = "<group>"; };
 		C235A012298FE785008F4FD0 /* MainMenuPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuPresenter.swift; sourceTree = "<group>"; };
 		C235FA75229DAED80098F8E9 /* GridViewItemProviderWriting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridViewItemProviderWriting.swift; sourceTree = "<group>"; };
@@ -2030,7 +1988,7 @@
 		C2BE805A2811DF3D009CBC4A /* AuthRequestsFlowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRequestsFlowController.swift; sourceTree = "<group>"; };
 		C2C02241297F222100D596A8 /* MainPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainPresenter.swift; sourceTree = "<group>"; };
 		C2C02243297F224700D596A8 /* MainModuleInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainModuleInteractor.swift; sourceTree = "<group>"; };
-		C2C1513F294E831300F8B511 /* Keys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keys.swift; sourceTree = "<group>"; };
+		C2C1513F294E831300F8B511 /* Keys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Keys.swift; path = opensource/Keys.swift; sourceTree = SOURCE_ROOT; };
 		C2C1DDD827CAA5CC002C7867 /* ComposeServiceAdvancedEditPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ComposeServiceAdvancedEditPresenter.swift; sourceTree = "<group>"; };
 		C2C1DDDA27CAA619002C7867 /* ComposeServiceAdvancedEditPresenter+Menu.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "ComposeServiceAdvancedEditPresenter+Menu.swift"; sourceTree = "<group>"; };
 		C2C1DDDC27CAA773002C7867 /* ComposeServiceAdvancedEditModuleInteractor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ComposeServiceAdvancedEditModuleInteractor.swift; sourceTree = "<group>"; };
@@ -2264,9 +2222,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				C253719C281DC900005FB118 /* Common.framework in Frameworks */,
-				C2B811DB284D1D62009FD99D /* FirebaseMessaging in Frameworks */,
-				C2B811D5284D1CFE009FD99D /* FirebaseCrashlytics in Frameworks */,
-				C2B811D9284D1D2C009FD99D /* FirebaseRemoteConfig in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -5634,7 +5589,6 @@
 				C2D17FF3291BB5D90072EBFD /* Generated */,
 				C2F8702A262C7A900032DB1F /* FileIcons */,
 				C2CB5D1125DB1B7E00A362A9 /* External */,
-				C2355B4A2221D33300BA001D /* GoogleService-Info.plist */,
 				C2BDC6DE1FC1F66F00967D0E /* TwoFAS.entitlements */,
 				C2D291DB2955FC9E0084FE1E /* Settings.bundle */,
 				C225E617241CFCE90041C238 /* Localizable.strings */,
@@ -6674,11 +6628,6 @@
 				C253719F281DC900005FB118 /* PBXTargetDependency */,
 			);
 			name = PushNotifications;
-			packageProductDependencies = (
-				C2B811D4284D1CFE009FD99D /* FirebaseCrashlytics */,
-				C2B811D8284D1D2C009FD99D /* FirebaseRemoteConfig */,
-				C2B811DA284D1D62009FD99D /* FirebaseMessaging */,
-			);
 			productName = PushNotifications;
 			productReference = C21F05BA1FC761450038E28F /* PushNotifications.framework */;
 			productType = "com.apple.product-type.framework";
@@ -6691,24 +6640,19 @@
 				C23666701FB2644900989ACA /* Frameworks */,
 				C23666711FB2644900989ACA /* Resources */,
 				C200E4941FB38E8E00D7C748 /* Embed Frameworks */,
-				C28633DD1FFABD2200C8F4B4 /* Embed Foundation Extensions */,
 				C2035D422938143C00B94834 /* SwiftLint */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				C20924FA2938088B00803B6A /* PBXTargetDependency */,
 				C2932EF81FFE94A900FBD4D0 /* PBXTargetDependency */,
 				C200E4A01FB3911B00D7C748 /* PBXTargetDependency */,
 				C21F05C01FC761450038E28F /* PBXTargetDependency */,
 				C29DD5781FE844AE007ECEEE /* PBXTargetDependency */,
-				C28633D81FFABD2200C8F4B4 /* PBXTargetDependency */,
 				C2147CBB205D78600001D011 /* PBXTargetDependency */,
 				C26D14712263C5B500599101 /* PBXTargetDependency */,
 				C29626DC2370BD7F00C133BC /* PBXTargetDependency */,
 				C24D1C2E253C744F0029D27D /* PBXTargetDependency */,
-				C2C3AE1C269E224B00506ACF /* PBXTargetDependency */,
-				C2C3AE3E269E274700506ACF /* PBXTargetDependency */,
 				C241D44A278B9E0E00D7C604 /* PBXTargetDependency */,
 			);
 			name = TwoFAS;
@@ -6971,20 +6915,6 @@
 					C23666721FB2644900989ACA = {
 						CreatedOnToolsVersion = 9.1;
 						LastSwiftMigration = 1020;
-						SystemCapabilities = {
-							com.apple.ApplicationGroups.iOS = {
-								enabled = 1;
-							};
-							com.apple.BackgroundModes = {
-								enabled = 1;
-							};
-							com.apple.Keychain = {
-								enabled = 1;
-							};
-							com.apple.Push = {
-								enabled = 1;
-							};
-						};
 					};
 					C241D444278B9E0E00D7C604 = {
 						CreatedOnToolsVersion = 13.2.1;
@@ -7069,7 +6999,6 @@
 				C23EBF102651276800FA9E81 /* XCRemoteSwiftPackageReference "Kronos" */,
 				C2CE0E1127934579007DB667 /* XCRemoteSwiftPackageReference "swift-protobuf" */,
 				C278121D27F9F4BF00F31453 /* XCRemoteSwiftPackageReference "SwCrypt" */,
-				C2B811CD284D1C9E009FD99D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 				C23C8919294B862D0071E6CB /* XCRemoteSwiftPackageReference "Dynamic" */,
 			);
 			productRefGroup = C23666741FB2644900989ACA /* Products */;
@@ -7124,7 +7053,6 @@
 				C230DB8C274710E5005E7060 /* icon_64.png in Resources */,
 				C225E612241CFCD10041C238 /* InfoPlist.strings in Resources */,
 				C23666841FB2644900989ACA /* LaunchScreen.storyboard in Resources */,
-				C2355B4B2221D33300BA001D /* GoogleService-Info.plist in Resources */,
 				C225E615241CFCE90041C238 /* Localizable.strings in Resources */,
 				C23666811FB2644900989ACA /* Assets.xcassets in Resources */,
 				C2D291DC2955FC9E0084FE1E /* Settings.bundle in Resources */,
@@ -8221,10 +8149,6 @@
 			target = C200E4991FB3911B00D7C748 /* Storage */;
 			targetProxy = C200E49F1FB3911B00D7C748 /* PBXContainerItemProxy */;
 		};
-		C20924FA2938088B00803B6A /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			productRef = C20924F92938088B00803B6A /* SwiftGenPlugin */;
-		};
 		C212061324119771001B2194 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = C2932EF11FFE94A900FBD4D0 /* Common */;
@@ -8302,11 +8226,6 @@
 			target = C26D146A2263C5B400599101 /* Token */;
 			targetProxy = C26D14702263C5B500599101 /* PBXContainerItemProxy */;
 		};
-		C28633D81FFABD2200C8F4B4 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = C28633CA1FFABD2200C8F4B4 /* TwoFASAuth */;
-			targetProxy = C28633D71FFABD2200C8F4B4 /* PBXContainerItemProxy */;
-		};
 		C2932EF81FFE94A900FBD4D0 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = C2932EF11FFE94A900FBD4D0 /* Common */;
@@ -8345,16 +8264,6 @@
 			platformFilter = ios;
 			target = C26D146A2263C5B400599101 /* Token */;
 			targetProxy = C2B90F09281EEDC5004B8AEC /* PBXContainerItemProxy */;
-		};
-		C2C3AE1C269E224B00506ACF /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = C2C3AE0C269E224A00506ACF /* TwoFASWidgetExtension */;
-			targetProxy = C2C3AE1B269E224B00506ACF /* PBXContainerItemProxy */;
-		};
-		C2C3AE3E269E274700506ACF /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = C2C3AE24269E274700506ACF /* TwoFASServiceIntent */;
-			targetProxy = C2C3AE3D269E274700506ACF /* PBXContainerItemProxy */;
 		};
 		C2CCEAC525CCAC150020AAE3 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -8506,7 +8415,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -8545,7 +8453,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -8582,7 +8489,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -8622,7 +8528,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -8660,7 +8565,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -8704,7 +8608,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -8769,7 +8672,7 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_BITCODE = NO;
@@ -8834,7 +8737,7 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_BITCODE = NO;
@@ -8866,13 +8769,11 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(EMBEDDED_CONTENT_CONTAINS_SWIFT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
-				CODE_SIGN_ENTITLEMENTS = TwoFAS/Other/TwoFAS.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEPLOYMENT_POSTPROCESSING = NO;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = "";
 				INFOPLIST_FILE = TwoFAS/Other/Info.plist;
@@ -8888,7 +8789,7 @@
 					"$(OTHER_LDFLAGS)",
 					"-ObjC",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.twofas.org;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twofas.ios154.$(DEVELOPMENT_TEAM:default=local)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -8908,12 +8809,10 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(EMBEDDED_CONTENT_CONTAINS_SWIFT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
-				CODE_SIGN_ENTITLEMENTS = TwoFAS/Other/TwoFAS.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEPLOYMENT_POSTPROCESSING = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = "";
 				INFOPLIST_FILE = TwoFAS/Other/Info.plist;
@@ -8928,7 +8827,7 @@
 					"$(OTHER_LDFLAGS)",
 					"-ObjC",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.twofas.org;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.twofas.ios154.$(DEVELOPMENT_TEAM:default=local)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRIPFLAGS = "-rSTx";
@@ -8955,7 +8854,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9000,7 +8898,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9041,7 +8938,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9081,7 +8977,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9120,7 +9015,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9162,7 +9056,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9196,11 +9089,10 @@
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = TwoFASAuth/TwoFASAuth.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				FRAMEWORK_SEARCH_PATHS = "";
 				INFOPLIST_FILE = TwoFASAuth/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
@@ -9224,11 +9116,10 @@
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = TwoFASAuth/TwoFASAuth.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				FRAMEWORK_SEARCH_PATHS = "";
 				INFOPLIST_FILE = TwoFASAuth/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
@@ -9258,7 +9149,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
 				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9298,7 +9188,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
 				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9336,7 +9225,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9377,7 +9265,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9415,7 +9302,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9455,7 +9341,6 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -9490,7 +9375,6 @@
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				INFOPLIST_FILE = TwoFASTests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -9515,7 +9399,6 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				INFOPLIST_FILE = TwoFASTests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -9541,11 +9424,10 @@
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_ENTITLEMENTS = TwoFAS/Other/TwoFASWidgetExtension.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				INFOPLIST_FILE = TwoFASWidget/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -9571,11 +9453,10 @@
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_ENTITLEMENTS = TwoFAS/Other/TwoFASWidgetExtension.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				INFOPLIST_FILE = TwoFASWidget/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -9598,11 +9479,10 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_ENTITLEMENTS = TwoFASServiceIntent/TwoFASServiceIntent.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				INFOPLIST_FILE = TwoFASServiceIntent/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -9626,11 +9506,10 @@
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_ENTITLEMENTS = TwoFASServiceIntent/TwoFASServiceIntent.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				INFOPLIST_FILE = TwoFASServiceIntent/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -9655,7 +9534,6 @@
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				INFOPLIST_FILE = ProtectionTests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -9682,7 +9560,6 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(EMBEDDED_CONTENT_CONTAINS_SWIFT)";
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = ZY8UR5ADFW;
 				INFOPLIST_FILE = ProtectionTests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -9876,14 +9753,6 @@
 				minimumVersion = 4.2.1;
 			};
 		};
-		C24AEDBC291BBEE9005F59CB /* XCRemoteSwiftPackageReference "SwiftGenPlugin" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/BookBeat/SwiftGenPlugin";
-			requirement = {
-				branch = "xcodeproject-support";
-				kind = branch;
-			};
-		};
 		C278121D27F9F4BF00F31453 /* XCRemoteSwiftPackageReference "SwCrypt" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/soyersoyer/SwCrypt";
@@ -9908,14 +9777,6 @@
 				minimumVersion = 5.4.0;
 			};
 		};
-		C2B811CD284D1C9E009FD99D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
-			requirement = {
-				kind = exactVersion;
-				version = 9.1.0;
-			};
-		};
 		C2CE0E1127934579007DB667 /* XCRemoteSwiftPackageReference "swift-protobuf" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/apple/swift-protobuf.git";
@@ -9927,11 +9788,6 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		C20924F92938088B00803B6A /* SwiftGenPlugin */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C24AEDBC291BBEE9005F59CB /* XCRemoteSwiftPackageReference "SwiftGenPlugin" */;
-			productName = "plugin:SwiftGenPlugin";
-		};
 		C23C891A294B862D0071E6CB /* Dynamic */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = C23C8919294B862D0071E6CB /* XCRemoteSwiftPackageReference "Dynamic" */;
@@ -9956,21 +9812,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = C2ABB61A25379D4B005CD66F /* XCRemoteSwiftPackageReference "PKHUD" */;
 			productName = PKHUD;
-		};
-		C2B811D4284D1CFE009FD99D /* FirebaseCrashlytics */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C2B811CD284D1C9E009FD99D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseCrashlytics;
-		};
-		C2B811D8284D1D2C009FD99D /* FirebaseRemoteConfig */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C2B811CD284D1C9E009FD99D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseRemoteConfig;
-		};
-		C2B811DA284D1D62009FD99D /* FirebaseMessaging */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = C2B811CD284D1C9E009FD99D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseMessaging;
 		};
 		C2CE0E1227934579007DB667 /* SwiftProtobuf */ = {
 			isa = XCSwiftPackageProductDependency;

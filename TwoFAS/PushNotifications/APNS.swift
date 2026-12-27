@@ -32,7 +32,6 @@ final class APNS: NSObject, UNUserNotificationCenterDelegate, NotificationStateP
     init(app: UIApplication) {
         self.center = UNUserNotificationCenter.current()
         self.app = app
-        app.registerForRemoteNotifications()
         
         super.init()
         
